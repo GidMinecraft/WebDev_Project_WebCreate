@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main Page</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Imperial+Script&family=Lobster&family=Playwrite+CU+Guides&display=swap" rel="stylesheet">
+</head>
+<body>
+
+
+    <header>
+        <div class="Head_Centre">
+         <!--1. Left Block-->
+        <div class="head_buttons">
+            <a href="#">📆 Book an Appointment</a>
+            <div class="Head_Find">
+                <a href="#">📍 Find us</a>
+            </div>
+        </div>
+
+        <div class="Head_Logo">
+            <p>Enchanted Locks</p>
+        </div>
+
+        <div class="Head_Right">
+            <span>📞 Call Us: +353 6 767 6767</span>
+        </div>
+
+    </div>
+        <nav class="topnav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a class="active" href="contact.html">Contact us</a>
+        </nav>
+    </div>
+    </header>
+
+    
+
+    <form action="" class="contact-form" onsubmit="validateForm()" name="myForm">
+        <label for="name">Name:</label>
+        <input type="text" name="fname" placeholder="Your Name"> 
+        <label for="email">Email:</label>
+        <input type="email" placeholder="Your Email" required> 
+
+        <select class="gappp" name="service" required>
+            <option value="" disabled selected>Select a Service</option>
+            <option value="Hair" >Hair</option>
+            <option value="Nails">Nails</option>
+            <option value="Makeup">Makeup</option>
+            <option value="Other">Other</option>
+        </select> 
+
+
+        <select class="gappp" name="Inquiry" required>
+            <option value="Inquiry" disabled selected>Inquiry Type</option>
+            <option value="Booking" >Booking</option>
+            <option value="Product_Rec">Product recommendations</option>
+            <option value="General_questions">General Questions</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <input type="textarea" placeholder="Additional Details"> 
+        <button class="gappp" type="submit">Send Message</button>
+    </form>
+
+
+    <footer>
+        <hr>
+        <p id="copyright"> <small>Copyright © 2025 Nina</p>
+    </footer>
+
+
+    <script src="JavaScipt/main.js"></script>
+</body>
+</html>
+
